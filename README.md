@@ -125,3 +125,9 @@ The script only opens the Windows snipping interface. It does not choose a save 
 ## Feedback
 
 When reporting a problem, include your Windows version, AutoHotkey version, X52 driver version, YTMDesktop version, controller number, and observed axis/button mapping. **Never include your token or INI file.**
+
+## Support this project
+
+If X52 Desktop Controls helped you, you can support my work with an optional tip.
+
+[☕ Buy me a coffee](https://buymeacoffee.com/ozanaltin)
